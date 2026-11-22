@@ -56,4 +56,4 @@ print(f"A palavra secreta era: {palavra}")
 
 print("=" * 35)
 
-#A utilização do len() para a verificação se foi digitado apenas uma letra e isalpha() verifica se é uma letra, e noa um número.
+#A utilização do len() para a verificação se foi digitado apenas uma letra e isalpha() verifica se é uma letra, e não um número.
