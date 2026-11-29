@@ -6,11 +6,9 @@ usuarios = []
 logado = False
 usuario_logado = ""
 
-# Função para limpar a tela
 def limpar_tela():
     os.system("cls" if os.name == "nt" else "clear")
 
-# Função para pausar o programa
 def continuar():
     input("\nPressione ENTER para continuar...")
 
